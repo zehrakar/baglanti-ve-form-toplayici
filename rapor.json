@@ -1,0 +1,134 @@
+{
+    "dosya": "test.html",
+    "ogrenci_no_son_iki": 36,
+    "baglanti_esigi": 9,
+    "toplam_baglanti": 10,
+    "baglantilar": [
+        "#anasayfa",
+        "#giris",
+        "#hakkimizda",
+        "#iletisim",
+        "#urunler",
+        "#destek",
+        "#profil",
+        "#ayarlar",
+        "#haberler",
+        "#sss"
+    ],
+    "toplam_form": 3,
+    "formlar": [
+        {
+            "action": "/login",
+            "method": "POST",
+            "inputs": [
+                {
+                    "name": "username",
+                    "type": "text"
+                },
+                {
+                    "name": "password",
+                    "type": "password"
+                }
+            ]
+        },
+        {
+            "action": "/search",
+            "method": "GET",
+            "inputs": [
+                {
+                    "name": "query",
+                    "type": "text"
+                },
+                {
+                    "name": "kategori",
+                    "type": "select"
+                }
+            ]
+        },
+        {
+            "action": "/contact",
+            "method": "POST",
+            "inputs": [
+                {
+                    "name": "isim",
+                    "type": "text"
+                },
+                {
+                    "name": "email",
+                    "type": "email"
+                },
+                {
+                    "name": "mesaj",
+                    "type": "textarea"
+                }
+            ]
+        }
+    ],
+    "bulgular": [
+        {
+            "severity": "Low",
+            "aciklama": "Sayfada bir bağlantı bulundu: #anasayfa",
+            "öneri": "Bağlantı adresinin doğru ve güvenilir olduğunu kontrol edin."
+        },
+        {
+            "severity": "Low",
+            "aciklama": "Sayfada bir bağlantı bulundu: #giris",
+            "öneri": "Bağlantı adresinin doğru ve güvenilir olduğunu kontrol edin."
+        },
+        {
+            "severity": "Low",
+            "aciklama": "Sayfada bir bağlantı bulundu: #hakkimizda",
+            "öneri": "Bağlantı adresinin doğru ve güvenilir olduğunu kontrol edin."
+        },
+        {
+            "severity": "Low",
+            "aciklama": "Sayfada bir bağlantı bulundu: #iletisim",
+            "öneri": "Bağlantı adresinin doğru ve güvenilir olduğunu kontrol edin."
+        },
+        {
+            "severity": "Low",
+            "aciklama": "Sayfada bir bağlantı bulundu: #urunler",
+            "öneri": "Bağlantı adresinin doğru ve güvenilir olduğunu kontrol edin."
+        },
+        {
+            "severity": "Low",
+            "aciklama": "Sayfada bir bağlantı bulundu: #destek",
+            "öneri": "Bağlantı adresinin doğru ve güvenilir olduğunu kontrol edin."
+        },
+        {
+            "severity": "Low",
+            "aciklama": "Sayfada bir bağlantı bulundu: #profil",
+            "öneri": "Bağlantı adresinin doğru ve güvenilir olduğunu kontrol edin."
+        },
+        {
+            "severity": "Low",
+            "aciklama": "Sayfada bir bağlantı bulundu: #ayarlar",
+            "öneri": "Bağlantı adresinin doğru ve güvenilir olduğunu kontrol edin."
+        },
+        {
+            "severity": "Low",
+            "aciklama": "Sayfada bir bağlantı bulundu: #haberler",
+            "öneri": "Bağlantı adresinin doğru ve güvenilir olduğunu kontrol edin."
+        },
+        {
+            "severity": "Low",
+            "aciklama": "Sayfada bir bağlantı bulundu: #sss",
+            "öneri": "Bağlantı adresinin doğru ve güvenilir olduğunu kontrol edin."
+        },
+        {
+            "severity": "Medium",
+            "aciklama": "Sayfada belirlenen esik degerinden fazla baglanti bulundu.",
+            "öneri": "Sayfadaki bağlantılar kontrol edilmeli ve gereksiz bağlantılar kaldırılmalıdır."
+        },
+        {
+            "severity": "Medium",
+            "aciklama": "Formda şifre alanı bulunuyor ve POST yöntemi kullanılıyor.",
+            "öneri": "Gerçek sistemlerde şifre gönderimi HTTPS üzerinden yapılmalıdır."
+        },
+        {
+            "severity": "Low",
+            "aciklama": "Form GET yöntemiyle veri gönderiyor.",
+            "öneri": "Hassas bilgiler GET yöntemiyle gönderilmemelidir."
+        }
+    ]
+}

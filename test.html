@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Test Sayfası</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+            margin: 0;
+        }
+
+        header {
+            background-color: #263b50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #34495e;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .container {
+            width: 70%;
+            margin: 30px auto;
+        }
+
+        .box {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+        }
+
+        input {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        button {
+            padding: 8px 15px;
+            background-color: #34495e;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            color: #555555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1 id="anasayfa">Web Test Sayfası</h1>
+        <p>Bağlantı ve Form Analiz Projesi</p>
+    </header>
+
+    <nav>
+        <a href="#anasayfa">Ana Sayfa</a>
+        <a href="#giris">Giriş</a>
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#iletisim">İletişim</a>
+        <a href="#urunler">Ürünler</a>
+        <a href="#destek">Destek</a>
+        <a href="#profil">Profil</a>
+        <a href="#ayarlar">Ayarlar</a>
+        <a href="#haberler">Haberler</a>
+        <a href="#sss">SSS</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="box" id="giris">
+            <h2>Kullanıcı Girişi</h2>
+
+            <form action="/login" method="POST">
+                <input type="text" name="username" placeholder="Kullanıcı Adı">
+                <input type="password" name="password" placeholder="Şifre">
+                <button type="submit">Giriş Yap</button>
+            </form>
+        </div>
+
+        <div class="box">
+            <h2>Arama</h2>
+
+            <form action="/search" method="GET">
+                <input type="text" name="query" placeholder="Arama yap">
+
+                <select name="kategori">
+                    <option value="genel">Genel</option>
+                    <option value="teknoloji">Teknoloji</option>
+                </select>
+
+                <button type="submit">Ara</button>
+            </form>
+        </div>
+
+    </div>
+<div class="box">
+    <h2>İletişim</h2>
+
+    <form action="/contact" method="POST">
+        <input type="text" name="isim" placeholder="Adınız">
+        <input type="email" name="email" placeholder="E-posta">
+
+        <textarea name="mesaj" placeholder="Mesajınızı yazın"></textarea>
+
+        <button type="submit">Gönder</button>
+    </form>
+</div>
+    <div class="box" id="hakkimizda">
+        <h2>Hakkımızda</h2>
+        <p>Bu sayfa Python bağlantı ve form analiz projesi için hazırlanmıştır.</p>
+    </div>
+
+</body>
+</html>
+
